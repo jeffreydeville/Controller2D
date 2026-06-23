@@ -1,0 +1,16 @@
+{
+    "name": "TrigerZoneGivePowerUp.Runtime",
+    "rootNamespace": "TrigerZoneGivePowerUp.Runtime",
+    "references": [
+        "GUID:3400a91ba33c39c40b144a67fc0a2870"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

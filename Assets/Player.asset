@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: acf77f9381061704c999fec03d0ecea7, type: 3}
+  m_Name: Player
+  m_EditorClassIdentifier: PlayerStatistique.Runtime::PlayerStatistique.Runtime.Statistique
+  m_editDefaultValues: 0
+  m_MaxHp: 25
+  m_defaultMaxHp: 25
+  m_attackDamage: 10
+  m_defaultAttackDamage: 10
+  m_attackSpeed: 10
+  m_defaultAttackSpeed: 10
+  m_attackrange: 10
+  m_defaultAttackRange: 10
+  m_projectileSpeed: 10
+  m_defaultProjectileSpeed: 10
+  m_projectileLifeTime: 5
+  m_defaultProjectileLifeTime: 5
+  m_maxWalkSpeed: 10.1
+  m_defaultMaxWalkSpeed: 10.1
+  m_groundAcceleration: 13.9
+  m_defaultGroundAcceleration: 13.9
+  m_groundDeceleration: 25.1
+  m_defaultGroundDeceleration: 25.1
+  m_airAcceleration: 8
+  m_defaultAirAcceleration: 8
+  m_airDeceleration: 12.1
+  m_defaultAirDeceleration: 12.1
+  m_maxRunSpeed: 15.2
+  m_defaultMaxRunSpeed: 15.2
+  m_groundLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  m_groundDetectionRayLenght: 0.02
+  m_headDetectionRayLenght: 0.05
+  m_headWidth: 1
+  m_JumpHeight: 3
+  m_defaultJumpHeight: 4
+  m_jumpHeightCompensationFactor: 1.0556
+  m_defaultJumpHeightCompensationFactor: 1.1
+  m_timeTillJumpApex: 0.35
+  m_defaultTimeTillJumpApex: 0.35
+  m_gravityOnReleaseMultiplier: 3
+  m_defaultGravityOnReleaseMultiplier: 3
+  m_maxFallSpeed: 13
+  m_defaultMaxFallSpeed: 15
+  m_numberOfJumpsAllowed: 3
+  m_defaultNumberOfJumpsAllowed: 2
+  m_timeForUpwardsCancel: 0.1
+  m_defaultTimeForUpwardsCancel: 0.1
+  m_apexThreshold: 0.9
+  m_defaultApexThreshold: 0.9
+  m_apexHangTime: 0.06
+  m_defaultApexHangTime: 0.06
+  m_jumpBufferTime: 0.2
+  m_defaultJumpBufferTime: 0.2
+  m_jumpCoyoteTime: 0.2
+  m_defaultJumpCoyoteTime: 0.2
+  m_wallJump: 0
+  m_wallLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  m_wallDetectionRayLength: 0.05
+  m_wallJumpForceX: 40
+  m_defaultWallJumpForceX: 8
+  m_wallJumpForceY: 14
+  m_defaultWallJumpForceY: 12
+  m_wallJumpInputLockTime: 0.389
+  m_defaultWallJumpInputLockTime: 0.15
+  m_wallSlideGravityMultiplier: 0.3
+  m_defaultWallSlideGravityMultiplier: 0.3
+  m_dash: 1
+  m_defaultDash: 1
+  m_dashForce: 10
+  m_defaultDashForce: 10
+  m_dashDuration: 0.2
+  m_defaultDashDuration: 0.2
+  m_dashCooldown: 1
+  m_defaultDashCooldown: 1

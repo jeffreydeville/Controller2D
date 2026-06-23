@@ -1,0 +1,17 @@
+{
+    "name": "PirateAnimatior.Runtime",
+    "rootNamespace": "PirateAnimatior.Runtime",
+    "references": [
+        "GUID:1dd6d728f9562024c8e7366f40fc3869",
+        "GUID:3400a91ba33c39c40b144a67fc0a2870"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
