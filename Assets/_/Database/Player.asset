@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Player
   m_EditorClassIdentifier: PlayerStatistique.Runtime::PlayerStatistique.Runtime.Statistique
   m_editDefaultValues: 0
-  m_MaxHp: 25
-  m_defaultMaxHp: 25
+  m_MaxHp: 10
+  m_defaultMaxHp: 10
   m_attackDamage: 10
   m_defaultAttackDamage: 10
   m_attackSpeed: 10
@@ -25,56 +25,56 @@ MonoBehaviour:
   m_defaultProjectileSpeed: 10
   m_projectileLifeTime: 5
   m_defaultProjectileLifeTime: 5
-  m_maxWalkSpeed: 10.1
-  m_defaultMaxWalkSpeed: 10.1
-  m_groundAcceleration: 13.9
-  m_defaultGroundAcceleration: 13.9
-  m_groundDeceleration: 25.1
-  m_defaultGroundDeceleration: 25.1
-  m_airAcceleration: 8
-  m_defaultAirAcceleration: 8
-  m_airDeceleration: 12.1
-  m_defaultAirDeceleration: 12.1
-  m_maxRunSpeed: 15.2
-  m_defaultMaxRunSpeed: 15.2
+  m_maxWalkSpeed: 10
+  m_defaultMaxWalkSpeed: 10
+  m_groundAcceleration: 10
+  m_defaultGroundAcceleration: 10
+  m_groundDeceleration: 10
+  m_defaultGroundDeceleration: 10
+  m_airAcceleration: 10
+  m_defaultAirAcceleration: 10
+  m_airDeceleration: 10
+  m_defaultAirDeceleration: 10
+  m_maxRunSpeed: 10
+  m_defaultMaxRunSpeed: 10
   m_groundLayer:
     serializedVersion: 2
     m_Bits: 8
   m_groundDetectionRayLenght: 0.02
-  m_headDetectionRayLenght: 0.05
-  m_headWidth: 1
-  m_JumpHeight: 3
-  m_defaultJumpHeight: 4
-  m_jumpHeightCompensationFactor: 1.0556
-  m_defaultJumpHeightCompensationFactor: 1.1
+  m_headDetectionRayLenght: 0.02
+  m_headWidth: 0.75
+  m_JumpHeight: 5
+  m_defaultJumpHeight: 10
+  m_jumpHeightCompensationFactor: 1.054
+  m_defaultJumpHeightCompensationFactor: 1.054
   m_timeTillJumpApex: 0.35
   m_defaultTimeTillJumpApex: 0.35
-  m_gravityOnReleaseMultiplier: 3
-  m_defaultGravityOnReleaseMultiplier: 3
-  m_maxFallSpeed: 13
-  m_defaultMaxFallSpeed: 15
-  m_numberOfJumpsAllowed: 3
+  m_gravityOnReleaseMultiplier: 2
+  m_defaultGravityOnReleaseMultiplier: 2
+  m_maxFallSpeed: 26
+  m_defaultMaxFallSpeed: 26
+  m_numberOfJumpsAllowed: 2
   m_defaultNumberOfJumpsAllowed: 2
-  m_timeForUpwardsCancel: 0.1
-  m_defaultTimeForUpwardsCancel: 0.1
-  m_apexThreshold: 0.9
-  m_defaultApexThreshold: 0.9
-  m_apexHangTime: 0.06
-  m_defaultApexHangTime: 0.06
-  m_jumpBufferTime: 0.2
-  m_defaultJumpBufferTime: 0.2
-  m_jumpCoyoteTime: 0.2
-  m_defaultJumpCoyoteTime: 0.2
-  m_wallJump: 0
+  m_timeForUpwardsCancel: 0.027
+  m_defaultTimeForUpwardsCancel: 0.027
+  m_apexThreshold: 0.97
+  m_defaultApexThreshold: 0.97
+  m_apexHangTime: 0.075
+  m_defaultApexHangTime: 0.075
+  m_jumpBufferTime: 0.125
+  m_defaultJumpBufferTime: 0.125
+  m_jumpCoyoteTime: 0.1
+  m_defaultJumpCoyoteTime: 0.1
+  m_wallJump: 1
   m_wallLayer:
     serializedVersion: 2
     m_Bits: 64
-  m_wallDetectionRayLength: 0.05
+  m_wallDetectionRayLength: 0.5
   m_wallJumpForceX: 40
   m_defaultWallJumpForceX: 8
-  m_wallJumpForceY: 14
+  m_wallJumpForceY: 20
   m_defaultWallJumpForceY: 12
-  m_wallJumpInputLockTime: 0.389
+  m_wallJumpInputLockTime: 0.15
   m_defaultWallJumpInputLockTime: 0.15
   m_wallSlideGravityMultiplier: 0.3
   m_defaultWallSlideGravityMultiplier: 0.3
